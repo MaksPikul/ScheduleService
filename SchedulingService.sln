@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SchedulingService", "SchedulingService\SchedulingService.csproj", "{93C2C87B-4047-4934-AC6A-7A2896C491B8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ServiceIntergrationTests", "ServiceIntergrationTests\ServiceIntergrationTests.csproj", "{76E895BB-4F9F-4B50-A1B5-1B0587D2208B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ServiceUnitTests", "ServiceUnitTests\ServiceUnitTests.csproj", "{874DE46A-DD88-4FD8-A789-10C4D0663D26}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{93C2C87B-4047-4934-AC6A-7A2896C491B8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{93C2C87B-4047-4934-AC6A-7A2896C491B8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{93C2C87B-4047-4934-AC6A-7A2896C491B8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{93C2C87B-4047-4934-AC6A-7A2896C491B8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{76E895BB-4F9F-4B50-A1B5-1B0587D2208B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{76E895BB-4F9F-4B50-A1B5-1B0587D2208B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{76E895BB-4F9F-4B50-A1B5-1B0587D2208B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{76E895BB-4F9F-4B50-A1B5-1B0587D2208B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{874DE46A-DD88-4FD8-A789-10C4D0663D26}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{874DE46A-DD88-4FD8-A789-10C4D0663D26}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{874DE46A-DD88-4FD8-A789-10C4D0663D26}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{874DE46A-DD88-4FD8-A789-10C4D0663D26}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
